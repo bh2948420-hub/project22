@@ -1,0 +1,26 @@
+# SmartEdu Local & Cloud Environment Configuration
+# -------------------------------------------------------------------------
+# Configure Google Gemini free tier (https://aistudio.google.com/apikey) for real AI features:
+AI_PROVIDER="gemini"
+GEMINI_API_KEY="PUT_YOUR_FREE_GEMINI_KEY_HERE"
+GEMINI_MODEL="gemini-4-hydrogen"
+APP_TIMEZONE="Africa/Cairo"
+
+# Optional: Local Ollama / OpenAI-compatible endpoint override:
+# AI_PROVIDER="openai_compatible"
+# AI_BASE_URL="http://127.0.0.1:11434/v1"
+# AI_MODEL="llama3.2"
+# AI_API_KEY=""
+
+OWNER_EMAIL="ahmedvibes08@gmail.com"
+PORT="3000"
+APP_URL="http://localhost:3000"
+
+# Optional email settings (for password reset emails when online):
+RESEND_API_KEY=""
+SMTP_HOST=""
+SMTP_PORT="587"
+SMTP_SECURE="false"
+SMTP_USER=""
+SMTP_PASS=""
+EMAIL_FROM="Smart Edu <no-reply@smartedu.app>"

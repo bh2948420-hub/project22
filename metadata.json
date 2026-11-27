@@ -1,0 +1,6 @@
+{
+  "name": "Smart Edu",
+  "description": "Smart Edu helps you learn smarter, not harder. A personalized AI-powered educational platform with connected study plans, materials, quizzes, quests, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
